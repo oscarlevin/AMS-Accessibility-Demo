@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+  
+  <xi:include href="./docinfo.ptx" />
+
+  <article>
+    <title>Sample Worksheet</title>
+    
+    <worksheet>
+      <title></title>
+    </worksheet>
+  <introduction>
+    <p> Text before the first section. </p>
+  </introduction>
+
+
+  </article>
+</pretext>
+
+
+
+\begin{questions}
+
+\question What is the last digit (i.e., the unit's digit) of $6^n$?  Can we determine this in terms of $n$? Let's explore. Let's first decide what the last digit of $6^{419}$ is. What if you knew that the last digit of $6^{418}$ was a 2?  How would that help?
+
+\vskip 1in
+
+\question The last digit of $6^{418}$ is \emph{not} a 2 though. What is it?  Would it help to know the last digit of $6^{417}$?  How far do you need to go back?
+
+\vskip 1in
+
+\question What is your conjecture?  ``For all $n \ge 1$, the last digit of $6^n$ is ...''.
+
+If we want to prove your conjecture for \alert{all} $n\ge 1$, we must prove it for $n=1$, then for $n=2$, then $n = 3$, and so on. How could we possibly do that???
+
+\begin{parts}
+
+\part First, write the first line of a proof by contradiction. Remember, in a proof by contradiction, you start by assuming the \emph{negation} of what you want to prove.
+
+\vspace{.5in}
+
+\part If you know (or assume) that \emph{there exists} some $n$ with some property, then you don't know much, since there might be \emph{lots} of such $n$. So which one should we work with?
+
+\vspace{0.5in}
+
+\part If $6^n$ did not end in a 6, but $6^{n-1}$ did, then....?
+
+\vspace{1in}
+
+\end{parts}
+
+\clearpage
+
+The \emph{minimal criminal} proof we outlined on the previous page can be implemented in a different format, called a \terminology{proof by induction}. This is how it works: To prove that a statement $P(n)$ is true for all $n \ge a$ (for some $a$), we prove two things:
+
+\begin{enumerate}
+  \item That $P(a)$ is true. This is called the base case.
+  \item That for any $k \ge a$, if $P(k)$ is true, then $P(k+1)$ is true. This is called the inductive case.
+\end{enumerate}
+
+You should think about why this is really equivalent to a minimal criminal argument. But first, let's simply apply the induction proof style to our conjecture about the last digit of $6^n$.
+
+\question First, define what the statement $P(n)$ is. You might write, ``Let $P(n)$ be the statement...'' to start this definition. Test your definition out: what is the statement $P(1)$?  What is $P(4)$?
+
+\vskip 1in
+
+\question Is the base case true?  First, say what the base case should be, and then verify it is a true statement.
+
+\vskip 1in
+
+\question What implication do you need to prove to complete the inductive case?  You should start the inductive case with, ``Fix $k \ge 1$; we will show that the implication...''.
+
+\vskip 1in
+
+\question Now prove the implication. You could use a direct proof, or a proof by contrapositive, or a proof by contradiction. Here a direct proof is likely easiest (although a proof by contradiction will feel more like what you did on the last page).
+
+\vskip 1in
+
+
+\question Finally, we pull it all together by concluding the induction proof by saying, ``Therefore, by the Principle of Mathematical Induction, the last digit of $6^n$ is 6, for all $n \ge 1$.''
+
+\end{questions}
